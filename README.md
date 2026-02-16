@@ -10,15 +10,9 @@ KickStarter for install zapret daemon to EasyWRT routers simply
 
 4. Download the script using curl to /tmp directory
      ##### For example
-    curl -L -O [link_to_file]
+    curl -L -O [link_to_raw file] && sh install.sh
      
-5. Take execute flag to downloaded file
-
-    chmod +x [filename]
-
-
-7. Start the script ./[filename]
-8. follow the installer's questions and instructions
+5. follow the installer's questions and instructions
      All questions of "Y/N" except answer NFQWS method must be default.
-9. At the end of the installation, a health check will be launched on the video segment from youtube.
-10. Install is done 
+6. At the end of the installation, a health check will be launched on the video segment from youtube.
+7. Install is done 
