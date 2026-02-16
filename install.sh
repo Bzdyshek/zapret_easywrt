@@ -1,4 +1,6 @@
-#!/bin/ash
+#!/bin/sh
+#change softlink of wget from busybox (don't work with https links) to uclient-fetch (this one can use https links)
+ln -s -f /bin/uclient-fetch /usr/bin/wget 
 clear
 cd /tmp
 # The latest version installed without dancing with a tambourine
